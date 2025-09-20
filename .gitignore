@@ -1,0 +1,30 @@
+# Personal data and sensitive information
+data/session-logs.json
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node modules if any
+node_modules/
+
+# Personal notes (optional)
+notes/
+personal/
+
+# Backup files
+*.backup
+*.bak

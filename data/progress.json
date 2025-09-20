@@ -1,0 +1,107 @@
+{
+  "lastUpdated": "2024-09-20",
+  "currentSession": null,
+  "subjects": {
+    "linearAlgebra": {
+      "source": "3Blue1Brown Linear Algebra Series",
+      "currentVideo": 9,
+      "totalVideos": 15,
+      "videoTitles": {
+        "1": "Vectors, what even are they?",
+        "2": "Linear combinations, span, and basis vectors",
+        "3": "Linear transformations and matrices",
+        "4": "Matrix multiplication as composition",
+        "5": "Three-dimensional linear transformations",
+        "6": "The determinant",
+        "7": "Inverse matrices, column space and null space",
+        "8": "Nonsquare matrices as transformations",
+        "9": "Dot products and duality",
+        "10": "Cross products",
+        "11": "Cross products in the light of linear transformations",
+        "12": "Cramer's rule, explained geometrically",
+        "13": "Change of basis",
+        "14": "Eigenvectors and eigenvalues",
+        "15": "A quick trick for computing eigenvalues"
+      },
+      "completed": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "nextTarget": "Continue with Video 10 - Cross products",
+      "mscConnection": "Quantitative Methods for AI - Linear Algebra Foundation",
+      "notes": "Strong progress through transformations and determinants - ready for vector operations"
+    },
+    "python": {
+      "source": "100 Days of Code Python (Udemy)",
+      "currentDay": 3,
+      "totalDays": 100,
+      "completed": [1, 2],
+      "nextTarget": "Complete Day 3 - Control Flow and Logical Operators",
+      "mscConnection": "Big Data Technologies - Python Programming Foundation",
+      "focusAreas": ["Basic syntax", "Variables", "Data types", "Control structures"],
+      "notes": "Just starting Python fundamentals - need to accelerate for Big Data module"
+    },
+    "calculus": {
+      "source": "3Blue1Brown Essence of Calculus Series",
+      "currentVideo": 1,
+      "totalVideos": 12,
+      "videoTitles": {
+        "1": "The essence of calculus",
+        "2": "The paradox of the derivative",
+        "3": "Derivative formulas through geometry",
+        "4": "Visualizing the chain rule and product rule",
+        "5": "What's so special about Euler's number e?",
+        "6": "Implicit differentiation",
+        "7": "Limits, L'Hôpital's rule, and epsilon delta definitions",
+        "8": "Integration and the fundamental theorem of calculus",
+        "9": "What does area have to do with slope?",
+        "10": "Higher order derivatives",
+        "11": "Taylor series",
+        "12": "What they won't teach you in calculus"
+      },
+      "completed": [],
+      "nextTarget": "Start Video 1 - The essence of calculus",
+      "mscConnection": "Quantitative Methods for AI - Calculus foundations for optimization and ML",
+      "notes": "Will pair perfectly with Linear Algebra for complete math foundation"
+    },
+    "aiTheory": {
+      "source": "AI: A Modern Approach (Russell & Norvig)",
+      "currentChapter": 2,
+      "totalChapters": 28,
+      "completed": [1],
+      "nextTarget": "Complete Chapter 2 - Intelligent Agents",
+      "mscConnection": "AI for Autonomous Systems - Foundation concepts",
+      "keyTopics": ["Agent types", "Environment types", "Agent architectures", "Rationality"],
+      "notes": "Building foundation for autonomous systems concepts"
+    }
+  },
+  "studySchedule": {
+    "preferredTimes": ["6:00-8:00", "19:00-21:00"],
+    "sessionLength": 25,
+    "breakLength": 5,
+    "weeklyGoal": "5-6 sessions",
+    "currentWeek": {
+      "sessionsCompleted": 0,
+      "target": 6,
+      "note": "Starting fresh with Learning Coordinator system"
+    }
+  },
+  "mscSchedule": {
+    "semester1": {
+      "startDate": "2024-09-23",
+      "endDate": "2024-12-15",
+      "modules": [
+        "Legal, Ethical & Professional Issues (10 Credits)",
+        "Quantitative Methods for AI (10 Credits)",
+        "Big Data Technologies (20 Credits)",
+        "AI for Autonomous Systems (20 Credits)"
+      ]
+    },
+    "semester2": {
+      "startDate": "2025-01-13",
+      "endDate": "2025-05-16",
+      "modules": [
+        "Deep Learning & Neural Nets (20 Credits)",
+        "AI for Finance (20 Credits)",
+        "Machine Learning for Data Analytics (20 Credits)"
+      ]
+    }
+  }
+}
